@@ -1,0 +1,4 @@
+project_id = "npfhquimetqvxjazwlqq"
+
+[functions.analyze-threat]
+verify_jwt = false
